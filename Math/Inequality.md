@@ -166,10 +166,10 @@ $$
 #### 2.2.3 Homogeneity
 
 $$
-\begin{align*}
 \text{Assume } \sum a_i^2 = \sum b_i^2 = 1, \\
-\left (\sum a_i b_i \right )^2 \leq \left (\sum \frac{a_i^2 + b_i^2} 2 \right )^2 = 1
-\end{align*}
+\left (\sum a_i b_i \right )^2 \leq \left (\sum \frac{a_i^2 + b_i^2} 2 \right )^2 = 1 = \left (\sum a_i^2 \right ) \left (\sum b_i^2 \right ) \\
+\iff \left (\sum a_i^2 \right ) \left (\sum b_i^2 \right ) \geq \left (\sum a_i b_i \right )^2 \\
+\text{iff } \forall \ i, j, \ a_i b_j = a_j b_i \text{ takes equality. } \square
 $$
 
 ### <span id=href23>2.3 (1.6) Proof of QM-AM Inequality</span>
