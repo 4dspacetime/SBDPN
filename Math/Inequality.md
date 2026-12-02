@@ -208,7 +208,7 @@ $$
 \implies n \left (\sum a_i^2 \right ) & \ge \left (\sum a_i \right )^2 \\
 \frac{\sum a_i^2} n & \ge \left (\frac{\sum a_i} n \right )^2 \\
 \sqrt{\frac{\sum a_i^2} n} & \ge \frac{\sum a_i} n \\
-\text{i.e., } \mathbf Q & \ge \mathbf A \\
+\text{i.e., } \mathbf Q & \ge \mathbf A, \\
 \text{iff } \forall \ i, j, \ a_i & = a_j \text{ takes equality. } \Box
 \end{align*}
 $$
