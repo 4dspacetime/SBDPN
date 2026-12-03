@@ -21,9 +21,9 @@ $\text{Prove } P(n)$
 
 1. $\text{Prove } P(n_{min})$
 
-2. $\text{Assume } P(k)$
+2. $\text{Assume } P(i) \ (i \ge n_{min})$
 
-3. $\text{Prove } P(k) \implies P(k + 1)$
+3. $\text{Prove } P(i) \implies P(i + 1)$
 
 #### 1.2.2 2nd MI
 
@@ -31,16 +31,16 @@ $\text{Prove } P(n)$
 
 2. $\text{Same as 1.2.1.2}$
 
-3. $\text{Prove } P(1), P(2), P(3), \dots , P(k - 1), P(k) \implies P(k+1)$
+3. $\text{Prove } P(n_{min}), P(n_{min} + 1), \dots , P(i - 1), P(i) \implies P(i + 1)$
 
 #### 1.2.3 Reverse MI
 
-1. $\text{Prove } \forall \ k \in S \sub \mathbb N \ \land \ |S| = \aleph_0, \ P(k) \text{ (limitless) or } P(n_{max}) \text{ (limited)}$
-2. $\text{Prove } P(k) \implies P(k - 1)$
+1. $\text{Prove } \forall \ a \in A \subset \mathbb N \ \land \ |A| = \aleph_0, \ P(a) \text{ (limitless) or } P(n_{max}) \text{ (limited)}$
+2. $\text{Prove } P(i) \implies P(i - 1)$
 
 ##### 1.2.3.a Cauchy Induction
 
-1. $\text{Prove } P(2^k)$
+1. $\text{Prove } P(2^i)$
 
 2. $\text{Same as 1.2.3.2}$
 
@@ -48,9 +48,9 @@ $\text{Prove } P(n)$
 
 1. $\text{Prove } P(n_{min})$
 
-2. $\text{Prove } P(k) \implies Q(k)$
+2. $\text{Prove } P(i) \implies Q(i)$
 
-3. $\text{Prove } Q(k) \implies P(k + 1)$
+3. $\text{Prove } Q(i) \implies P(i + 1)$
 
 ### 1.4 Proof of AM-GM Inequality
 
@@ -78,34 +78,34 @@ $$
 $$
 \begin{align*}
 \text{Apparently, } \mathbf A_2 & \ge \mathbf G_2. \\
-\text{Assume } \mathbf A_{2^k} & \ge \mathbf G_{2^k}, \\
-\frac{\sum_{i = 1}^{2^k} a_i} n & \ge \sqrt[2^k]{\prod_{i = 1}^{2^k} a_i} \\
-\sum_{i = 1}^{2^{k + 1}} a_i = \sum_{i = 1}^{2^k} a_i + \sum_{i = 2^k + 1}^{2^{k + 1}} a_i & \ge 2^k \sqrt[2^k]{\prod_{i = 1}^{2^k} a_i} + 2^k \sqrt[2^k]{\prod_{i = 2^k + 1}^{2^{k + 1}} a_i} \\
-& = 2^k \left (\sqrt[2^k]{\prod_{i = 1}^{2^k} a_i} + \sqrt[2^k]{\prod_{i = 2^k + 1}^{2^{k + 1}} a_i} \right ) \\
-& = 2^{k + 1} \left (\frac{\sqrt[2^k]{\prod_{i = 1}^{2^k} a_i}} 2 + \frac{\sqrt[2^k]{\prod_{i = 2^k + 1}^{2^{k + 1}} a_i}} 2 \right ) \\
-& \ge 2^{k + 1} \sqrt{\left (\sqrt[2^k]{\prod_{i = 1}^{2^k} a_i} \right ) \left (\sqrt[2^k]{\prod_{i = 2^k + 1}^{2^{k + 1}} a_i} \right )} \\
-& = 2^{k + 1} \sqrt[2^{k + 1}]{\prod_{i = 1}^{2^{k + 1}} a_i} \\
-\iff \sum_{i = 1}^{2^{k + 1}} a_i & \ge 2^{k + 1} \sqrt[2^{k + 1}]{\prod_{i = 1}^{2^{k + 1}} a_i} \\
-\frac{\sum_{i = 1}^{2^{k + 1}} a_i}{2^{k + 1}} & \ge \sqrt[2^{k + 1}]{\prod_{i = 1}^{2^{k + 1}} a_i} \\
-\text{i.e., } \mathbf A_{2^{k + 1}} & \ge \mathbf G_{2^{k + 1}} \text{ (excl. equality condition),} \\
+\text{Assume } \mathbf A_{2^i} & \ge \mathbf G_{2^i}, \\
+\frac{\sum_{j = 1}^{2^i} a_j}{2^i} & \ge \sqrt[2^i]{\prod_{j = 1}^{2^i} a_j} \\
+\sum_{j = 1}^{2^{i + 1}} a_j = \sum_{j = 1}^{2^i} a_j + \sum_{j = 2^i + 1}^{2^{i + 1}} a_j & \ge 2^i \sqrt[2^i]{\prod_{j = 1}^{2^i} a_j} + 2^i \sqrt[2^i]{\prod_{j = 2^i + 1}^{2^{i + 1}} a_j} \\
+& = 2^i \left (\sqrt[2^i]{\prod_{j = 1}^{2^i} a_j} + \sqrt[2^i]{\prod_{j = 2^i + 1}^{2^{i + 1}} a_j} \right ) \\
+& = 2^{i + 1} \left (\frac{\sqrt[2^i]{\prod_{j = 1}^{2^i} a_j}} 2 + \frac{\sqrt[2^i]{\prod_{j = 2^i + 1}^{2^{i + 1}} a_j}} 2 \right ) \\
+& \ge 2^{i + 1} \sqrt{\left (\sqrt[2^i]{\prod_{j = 1}^{2^i} a_j} \right ) \left (\sqrt[2^i]{\prod_{j = 2^i + 1}^{2^{i + 1}} a_j} \right )} \\
+& = 2^{i + 1} \sqrt[2^{i + 1}]{\prod_{j = 1}^{2^{i + 1}} a_j} \\
+\iff \sum_{j = 1}^{2^{i + 1}} a_j & \ge 2^{i + 1} \sqrt[2^{i + 1}]{\prod_{j = 1}^{2^{i + 1}} a_j} \\
+\frac{\sum_{j = 1}^{2^{i + 1}} a_j}{2^{i + 1}} & \ge \sqrt[2^{i + 1}]{\prod_{j = 1}^{2^{i + 1}} a_j} \\
+\text{i.e., } \mathbf A_{2^{i + 1}} & \ge \mathbf G_{2^{i + 1}} \text{ (excl. equality condition),} \\
 \iff \mathbf A_{2^n} & \ge \mathbf G_{2^n}. \ \Box
 \end{align*}
 $$
 
 <div style=page-break-after:always></div>
 
-2. $\text{Prove } \mathbf A_k \ge \mathbf G_k \implies \mathbf A_{k - 1} \ge \mathbf G_{k - 1}$
+2. $\text{Prove } \mathbf A_i \ge \mathbf G_i \implies \mathbf A_{i - 1} \ge \mathbf G_{i - 1}$
 
 $$
 \begin{align*}
-\text{Assume } \mathbf A_k & \ge \mathbf G_k, \\
-\frac{\sum_{i = 1}^k a_i} k & \ge \sqrt[k]{\prod_{i = 1}^k a_i} \\
-\implies \frac{\sum_{i = 1}^{k - 1} a_i + \sqrt[k - 1]{\prod_{i = 1}^{k - 1} a_i}} k & \ge \sqrt[k]{\left (\prod_{i = 1}^{k - 1} a_i \right ) \sqrt[k - 1]{\prod_{i = 1}^{k - 1} a_i}} \\
-& =  \sqrt[k]{\left (\prod_{i = 1}^{k - 1} a_i \right )^{\frac k{k - 1}}} \\
-& = \sqrt[k - 1]{\prod_{i = 1}^{k - 1} a_i} \\
-\iff \frac{\sum_{i = 1}^{k - 1} a_i} k & \ge \frac{(k - 1)\sqrt[k - 1]{\prod_{i = 1}^{k - 1} a_i}} k \\
-\frac{\sum_{i = 1}^{k - 1} a_i}{k - 1} & \ge \sqrt[k - 1]{\prod_{i = 1}^{k - 1} a_i} \\
-\text{i.e., } \mathbf A_{k - 1} & \ge \mathbf G_{k - 1} \text{ (excl. equality condition),} \\
+\text{Assume } \mathbf A_i & \ge \mathbf G_i, \\
+\frac{\sum_{j = 1}^i a_j} i & \ge \sqrt[i]{\prod_{j = 1}^i a_j} \\
+\implies \frac{\sum_{j = 1}^{i - 1} a_j + \sqrt[i - 1]{\prod_{j = 1}^{i - 1} a_j}} i & \ge \sqrt[i]{\left (\prod_{j = 1}^{i - 1} a_j \right ) \sqrt[i - 1]{\prod_{j = 1}^{i - 1} a_j}} \\
+& =  \sqrt[i]{\left (\prod_{j = 1}^{i - 1} a_j \right )^{\frac i{i - 1}}} \\
+& = \sqrt[i - 1]{\prod_{j = 1}^{i - 1} a_j} \\
+\iff \frac{\sum_{j = 1}^{i - 1} a_j} i & \ge \frac{(i - 1)\sqrt[i - 1]{\prod_{j = 1}^{i - 1} a_j}} i \\
+\frac{\sum_{j = 1}^{i - 1} a_j}{i - 1} & \ge \sqrt[i - 1]{\prod_{j = 1}^{i - 1} a_j} \\
+\text{i.e., } \mathbf A_{i - 1} & \ge \mathbf G_{i - 1} \text{ (excl. equality condition),} \\
 \iff \mathbf A & \ge \mathbf G. \ \Box
 \end{align*}
 $$
@@ -156,10 +156,10 @@ $$
 
 $$
 \begin{align*}
-\text{Let } f(x) & = \sum (a_i x \pm b_i)^2 = \left (\sum a_i^2 \right ) x^2 \pm 2 \left (\sum a_i b_i \right ) x + \sum b_i^2 = 0, \\
+f(x) & := \sum (a_i x \pm b_i)^2 = \left (\sum a_i^2 \right ) x^2 \pm 2 \left (\sum a_i b_i \right ) x + \sum b_i^2, \\
 \Delta & = 4 \left (\sum a_i b_i \right )^2 - 4 \left (\sum a_i^2 \right ) \left (\sum b_i^2 \right ) \\
-& = 4 \left [\left (\sum a_i^2 \right ) \left (\sum b_i^2 \right ) - \left (\sum a_i b_i \right )^2 \right ] \\
-\because f(x) & \ge 0, \ \therefore \Delta = 4 \left [\left (\sum a_i^2 \right ) \left (\sum b_i^2 \right ) - \left (\sum a_i b_i \right )^2 \right ] \le 0, \\
+& = 4 \left [\left (\sum a_i b_i \right )^2 - \left (\sum a_i^2 \right ) \left (\sum b_i^2 \right ) \right ] \\
+\because f(x) & \ge 0, \ \therefore \Delta \le 0, \\
 & \iff \left (\sum a_i^2 \right ) \left (\sum b_i^2 \right ) \ge \left (\sum a_i b_i \right )^2 \\
 & \text{iff } \forall \ i, j, \ a_i b_j = a_j b_i \text{ takes equality. } \Box
 \end{align*}
@@ -177,11 +177,11 @@ $$
 #### 2.2.4 MI
 
 $$
-\text{Apparently, } a^2 b^2 \ge (a b)^2. \\
-\text{Assume } \left (\sum_{i = 1}^k a_i^2 \right ) \left (\sum_{i = 1}^k b_i^2 \right ) \ge \left (\sum_{i = 1}^k a_i b_i \right )^2, \\
-\text{Let } A = \sum_{i = 1}^k a_i^2, B = \sum_{i = 1}^k b_i^2, S = \sum_{i = 1}^k a_i b_i, \ x = a_{k + 1}, y = b_{k + 1}, \ A B \ge S^2 \\
-\left (\sum_{i = 1}^{k + 1} a_i^2 \right ) \left (\sum_{i = 1}^{k + 1} b_i^2 \right ) = (A + x^2) (B + y^2) \ge (\sqrt{A B} + x y) \ge (S + x y)^2 = \left (\sum_{i = 1}^{k + 1} a_i b_i \right )^2 \\
-\iff \left (\sum_{i = 1}^{k + 1} a_i^2 \right ) \left (\sum_{i = 1}^{k + 1} b_i^2 \right ) \ge \left (\sum_{i = 1}^{k + 1} a_i b_i \right )^2 \\
+\text{Apparently, } (a^2 + b^2) (c^2 + d^2) \ge (a c + b d)^2. \\
+\text{Assume } \left (\sum_{j = 1}^i a_j^2 \right ) \left (\sum_{j = 1}^i b_j^2 \right ) \ge \left (\sum_{j = 1}^i a_j b_j \right )^2, \\
+A := \sum_{j = 1}^i a_j^2, B := \sum_{j = 1}^i b_j^2, C := \sum_{j = 1}^i a_j b_j, \ x := a_{i + 1}, y := b_{i + 1}, \ A B \ge C^2 \\
+\left (\sum_{j = 1}^{i + 1} a_j^2 \right ) \left (\sum_{j = 1}^{i + 1} b_j^2 \right ) = (A + x^2) (B + y^2) \ge (\sqrt{A B} + |x y|)^2 \ge (C + x y)^2 = \left (\sum_{j = 1}^{i + 1} a_j b_j \right )^2 \\
+\iff \left (\sum_{j = 1}^{i + 1} a_j^2 \right ) \left (\sum_{j = 1}^{i + 1} b_j^2 \right ) \ge \left (\sum_{j = 1}^{i + 1} a_j b_j \right )^2 \\
 \iff \left (\sum a_i^2 \right ) \left (\sum b_i^2 \right ) \ge \left (\sum a_i b_i \right )^2 \text{(excl. equality condition). } \Box
 $$
 
@@ -193,7 +193,7 @@ $$
 \begin{align*}
 1' \quad \mathbf a = \mathbf 0 & \quad \checkmark \\
 2' \quad \mathbf a \neq \mathbf 0 & \\
-& \text{Let } \mathbf p = \text{proj}_{\mathbf a} \mathbf b = \frac{\mathbf a \cdot \mathbf b}{\| \mathbf a \|^2} \mathbf a, \\
+& \mathbf p := \text{proj}_{\mathbf a} \mathbf b = \frac{\mathbf a \cdot \mathbf b}{\| \mathbf a \|^2} \mathbf a, \\
 & \| \mathbf b \|^2 = \| \mathbf p \|^2 + \| \mathbf b - \mathbf p \|^2 \ge \| \mathbf p \|^2 = \frac{(\mathbf a \cdot \mathbf b)^2}{\| \mathbf a \|^2} \\
 & \implies \| \mathbf a \| \| \mathbf b \| \ge | \mathbf a \cdot \mathbf b| \\
 & \text{ iff } \mathbf a \parallel \mathbf b \text{ takes equality. } \Box
@@ -223,6 +223,6 @@ $$
 \boxed{\prod_{i = 1}^m \left (\sum_{j = 1}^n a_{i j} \right ) \ge \left (\sum_{j = 1}^n \sqrt[m]{\prod_{i = 1}^m a_{i j}} \right )^m}
 $$
 
-$\text{iff } \forall \ i,j, \ \exist \ u_i, v_j, \ a_{ij} = u_i v_j \text{ takes equality.}$
+$\text{iff } \forall \ i,j, \ \exists \ u_i, v_j \in \mathbb R_+ \cup \{ \, 0 \, \}, \ a_{ij} = u_i v_j \text{ takes equality.}$
 
 ### 3.2 Proof
