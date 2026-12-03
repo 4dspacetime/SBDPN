@@ -188,6 +188,8 @@ A := \sum_{j = 1}^i a_j^2, B := \sum_{j = 1}^i b_j^2, C := \sum_{j = 1}^i a_j b_
 \iff \left (\sum a_i^2 \right ) \left (\sum b_i^2 \right ) \ge \left (\sum a_i b_i \right )^2 \text{(excl. equality condition). } \Box
 $$
 
+<div style=page-break-after:always></div>
+
 #### 2.2.5 Vector
 
 $\iff \text{Proof } \forall \ \mathbf a = (a_1, a_2, a_3, \dots , a_{n - 1}, a_n), \mathbf b = (b_1, b_2, b_3, \dots , b_{n - 1}, b_n) \in \mathbb R^n,\ \| \mathbf a \| \| \mathbf b \| \ge | \mathbf a \cdot \mathbf b|, \text{ iff } \mathbf a \parallel \mathbf b \text{ takes equality.}$
