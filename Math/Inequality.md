@@ -36,6 +36,7 @@ $\text{Prove } P(n)$
 #### 1.2.3 Reverse MI
 
 1. $\text{Prove } \forall \ a \in A \subset \mathbb N \ \land \ |A| = \aleph_0, \ P(a) \text{ (limitless) or } P(n_{max}) \text{ (limited)}$
+
 2. $\text{Prove } P(i) \implies P(i - 1)$
 
 ##### 1.2.3.a Cauchy Induction
@@ -142,6 +143,8 @@ $$
 
 $\text{iff } \forall \ i, j, \ a_i b_j = a_j b_i \text{ takes equality.}$
 
+<div style=page-break-after:always></div>
+
 ### 2.2 Proof
 
 #### 2.2.1 Lagrange Equality
@@ -212,7 +215,7 @@ $$
 \text{iff } \forall \ i, j, \ a_i & = a_j \text{ takes equality. } \Box
 \end{align*}
 $$
-
+<!--
 ## 3. Carlson Inequality
 
 ### 3.1 General Form
@@ -226,3 +229,4 @@ $$
 $\text{iff } \forall \ i,j, \ \exists \ u_i, v_j \in \mathbb R_+ \cup \{ \, 0 \, \}, \ a_{ij} = u_i v_j \text{ takes equality.}$
 
 ### 3.2 Proof
+-->
